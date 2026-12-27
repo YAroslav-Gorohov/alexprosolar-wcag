@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Alex, solar expert at Evolution Energy — Prepaid TPO with up to 30–40% savings, no monthly escalators, and ownership transfer after 5 years. Soft-pull financing available. Free qualification check."
+    />
+    <title>Alex — Solar Expert | Prepaid TPO · Save up to 30–40%</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com/3.4.1"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+            colors: {
+              solar: {
+                50: '#FFFBEB', 100: '#FEF3C7', 200: '#FDE68A', 300: '#FCD34D',
+                400: '#FBBF24', 500: '#F59E0B', 600: '#D97706', 700: '#B45309',
+                800: '#92400E',
+              },
+              sky: {
+                50: '#EFF6FF', 100: '#DBEAFE', 200: '#BFDBFE', 300: '#93C5FD',
+                400: '#60A5FA', 500: '#3B82F6', 600: '#2563EB', 700: '#1D4ED8',
+                800: '#1E40AF', 900: '#1E3A8A',
+              },
+              ink: {
+                900: '#111827', 800: '#1F2937', 700: '#374151',
+                600: '#4B5563', 500: '#6B7280',
+              },
+            },
+            boxShadow: {
+              warm: '0 10px 40px -10px rgba(245, 158, 11, 0.35)',
+              sky: '0 10px 40px -10px rgba(59, 130, 246, 0.35)',
+              card: '0 4px 24px -8px rgba(17, 24, 39, 0.12)',
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      html { scroll-behavior: smooth; }
+      body { font-family: 'Inter', system-ui, sans-serif; }
+
+      /* WCAG 2.4.7 — visible keyboard focus */
+      a:focus-visible,
+      button:focus-visible,
+      input:focus-visible,
+      select:focus-visible,
+      textarea:focus-visible,
+      summary:focus-visible,
+      [tabindex]:focus-visible {
+        outline: 3px solid #1D4ED8;
+        outline-offset: 2px;
+        border-radius: 6px;
+      }
+      /* Focus on dark backgrounds */
+      footer a:focus-visible,
+      .bg-ink-900 a:focus-visible,
+      .bg-ink-900 button:focus-visible {
+        outline-color: #FCD34D;
+      }
+
+      /* Range slider — track/thumb contrast >= 3:1 */
+      input[type='range'] {
+        -webkit-appearance: none;
+        appearance: none;
+        height: 10px;
+        border-radius: 9999px;
+        background: #2563EB;
+        border: 1px solid #1D4ED8;
+      }
+      input[type='range']::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        appearance: none;
+        width: 28px;
+        height: 28px;
+        border-radius: 9999px;
+        background: #FBBF24;
+        border: 3px solid #111827;
+        box-shadow: 0 2px 8px rgba(17, 24, 39, 0.5);
+        cursor: pointer;
+      }
+      input[type='range']::-moz-range-thumb {
+        width: 28px;
+        height: 28px;
+        border-radius: 9999px;
+        background: #FBBF24;
+        border: 3px solid #111827;
+        box-shadow: 0 2px 8px rgba(17, 24, 39, 0.5);
+        cursor: pointer;
+      }
+
+      /* FAQ — no max-height clipping at 200% zoom / text spacing */
+      details > summary .chevron { transition: transform 0.25s ease; }
+      details[open] > summary .chevron { transform: rotate(180deg); }
+      details > .faq-body {
+        padding: 0 1.25rem 1.25rem 4.25rem;
+        overflow: visible;
+      }
+
+      .animate-fade-up { animation: fadeUp 0.7s ease-out both; }
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(24px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .animate-float { animation: float 6s ease-in-out infinite; }
+      @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+      }
+
+      /* Fallback for gradient text in forced-colors mode */
+      @media (forced-colors: active) {
+        .gradient-text {
+          -webkit-text-fill-color: CanvasText !important;
+          color: CanvasText !important;
+          background-image: none !important;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          animation-duration: 0.01ms !important;
+          transition-duration: 0.01ms !important;
+        }
+        html { scroll-behavior: auto; }
+      }
+    </style>
+  </head>
+
+  <body class="bg-white text-ink-800 antialiased">
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-[100] focus:rounded-lg focus:bg-ink-900 focus:px-4 focus:py-2 focus:text-white"
+    >
+      Skip to main content
+    </a>
+
+    <!-- HEADER -->
+    <header class="sticky top-0 z-50 border-b border-gray-100 bg-white/95 backdrop-blur-md">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6 sm:py-4">
+        <a href="#main-content" class="flex items-center gap-2 font-bold text-ink-900">
+          <span class="grid h-9 w-9 place-items-center rounded-xl bg-solar-700 text-white shadow-warm">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          </span>
+          <span class="text-lg">Alex</span>
+          <span class="hidden text-sm font-normal text-ink-600 sm:inline">· Solar Expert · Evolution Energy</span>
+        </a>
+        <div class="flex items-center gap-3">
+          <span class="hidden items-center gap-1.5 rounded-full bg-solar-50 px-3 py-1.5 text-xs font-semibold text-solar-800 ring-1 ring-solar-300 md:inline-flex">
+            <span aria-hidden="true">★</span> 5.0 EnergySage · Elite Installer
+          </span>
+          <a
+            href="#calculator"
+            class="inline-flex items-center gap-2 rounded-full bg-sky-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sky transition-all hover:bg-sky-700"
+          >
+            Contact me
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- HERO -->
+      <section class="relative overflow-hidden bg-gradient-to-b from-solar-50 via-white to-white">
+        <div aria-hidden="true" class="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-solar-300/40 blur-3xl"></div>
+        <div aria-hidden="true" class="pointer-events-none absolute -left-20 top-40 h-64 w-64 rounded-full bg-sky-200/40 blur-3xl"></div>
+
+        <div class="relative mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-20 lg:py-24">
+          <div class="grid items-center gap-10 lg:grid-cols-2">
+            <div class="order-1 lg:order-2">
+              <div class="relative mx-auto max-w-sm lg:max-w-md">
+                <div class="absolute inset-0 -rotate-3 rounded-[2rem] bg-solar-400/30"></div>
+                <img
+                  src="https://iili.io/CtuzDG4.jpg"
+                  alt="Alex, solar expert at Evolution Energy"
+                  class="relative aspect-[4/5] w-full rounded-[2rem] border-4 border-white object-cover shadow-warm"
+                  width="480"
+                  height="600"
+                />
+                <div class="absolute -bottom-4 -left-4 animate-float rounded-2xl bg-white px-4 py-3 shadow-card sm:-left-6">
+                  <div class="flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B45309" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 2v2M14 2v2M16 8a4 4 0 1 0-8 0M2 18a6 6 0 0 1 12 0M16 18a4 4 0 0 0 4-4M18 18a6 6 0 0 0-6-6M22 18a6 6 0 0 1-6-6"/></svg>
+                    <div class="text-left">
+                      <p class="text-xs text-ink-600">Avg. savings</p>
+                      <p class="font-bold text-ink-900">up to 30–40%</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="order-2 lg:order-1 animate-fade-up">
+              <span class="inline-flex items-center gap-2 rounded-full bg-sky-100 px-4 py-1.5 text-sm font-semibold text-sky-800">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+                Prepaid TPO · 0% escalator · Ownership in 5 years
+              </span>
+
+              <h1 class="mt-5 text-3xl font-bold leading-tight text-ink-900 sm:text-4xl lg:text-5xl">
+                Save up to 30–40% on solar.
+                <span class="gradient-text bg-gradient-to-r from-solar-800 to-solar-700 bg-clip-text text-transparent">
+                  Prepaid TPO with ownership after 5 years.
+                </span>
+              </h1>
+
+              <p class="mt-5 max-w-xl text-lg text-ink-700">
+                I'm Alex, manager at Evolution Energy. I'll personally check if your home qualifies for Propel's prepaid third-party ownership program — lower rate than the utility, no monthly escalators, and the system becomes yours after year 5. Free, no obligation.
+              </p>
+
+              <div class="mt-6 flex flex-wrap items-center gap-2 text-xs font-semibold text-ink-800">
+                <span class="inline-flex items-center gap-1 rounded-full bg-solar-50 px-3 py-1.5 ring-1 ring-solar-300">
+                  <span class="text-solar-700" aria-hidden="true">★★★★★</span> 5.0 · 127 EnergySage reviews
+                </span>
+                <span class="inline-flex items-center gap-1 rounded-full bg-sky-50 px-3 py-1.5 ring-1 ring-sky-300">
+                  <span aria-hidden="true">🛡️</span> Elite Installer · Screened &amp; Verified
+                </span>
+                <span class="inline-flex items-center gap-1 rounded-full bg-gray-50 px-3 py-1.5 ring-1 ring-gray-300">
+                  <span aria-hidden="true">★</span> 4.5 Google · 63 reviews
+                </span>
+              </div>
+
+              <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+                <a
+                  href="#calculator"
+                  class="inline-flex items-center justify-center gap-2 rounded-full bg-green-700 px-7 py-3.5 text-base font-semibold text-white shadow-md transition-all hover:bg-green-800"
+                >
+                  Check my qualification
+                </a>
+                <a href="#how" class="inline-flex items-center justify-center gap-2 px-4 py-3 text-base font-semibold text-sky-700 hover:text-sky-800">
+                  See how Propel works
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="animate-bounce" aria-hidden="true" focusable="false"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHY ME -->
+      <section class="bg-white py-16 sm:py-24">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6">
+          <div class="mx-auto max-w-2xl text-center">
+            <p class="text-sm font-bold uppercase tracking-wider text-solar-700">Why work with me</p>
+            <h2 class="mt-3 text-3xl font-bold text-ink-900 sm:text-4xl">
+              Why work with me instead of searching on your own?
+            </h2>
+            <p class="mt-4 text-lg text-ink-600">
+              Three reasons homeowners ask Alex to run the numbers instead of signing with the first door-knocker.
+            </p>
+          </div>
+
+          <div class="mt-12 grid gap-6 md:grid-cols-3">
+            <article class="group rounded-2xl border border-gray-200 bg-white p-7 shadow-card transition-all hover:-translate-y-1 hover:border-solar-300 hover:shadow-warm">
+              <div class="grid h-14 w-14 place-items-center rounded-2xl bg-gradient-to-br from-solar-600 to-solar-700 text-white shadow-warm transition-transform group-hover:scale-110">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01M12 10h.01M8 10h.01M12 14h.01M8 14h.01M12 18h.01M8 18h.01"/></svg>
+              </div>
+              <h3 class="mt-5 text-xl font-bold text-ink-900">I do the math myself</h3>
+              <p class="mt-3 text-base text-ink-600">
+                You share your address and electric bill — I model the Propel prepaid TPO offer for your home. No middlemen, no scripted sales pitch.
+              </p>
+            </article>
+
+            <article class="group rounded-2xl border border-gray-200 bg-white p-7 shadow-card transition-all hover:-translate-y-1 hover:border-solar-300 hover:shadow-warm">
+              <div class="grid h-14 w-14 place-items-center rounded-2xl bg-gradient-to-br from-solar-600 to-solar-700 text-white shadow-warm transition-transform group-hover:scale-110">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+              </div>
+              <h3 class="mt-5 text-xl font-bold text-ink-900">No complex schemes</h3>
+              <p class="mt-3 text-base text-ink-600">
+                The system owner claims the commercial 48E tax credit — not your wallet. Your prepaid rate is locked, and you never file IRS paperwork.
+              </p>
+            </article>
+
+            <article class="group rounded-2xl border border-gray-200 bg-white p-7 shadow-card transition-all hover:-translate-y-1 hover:border-solar-300 hover:shadow-warm">
+              <div class="grid h-14 w-14 place-items-center rounded-2xl bg-gradient-to-br from-solar-600 to-solar-700 text-white shadow-warm transition-transform group-hover:scale-110">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H4a1 1 0 0 1-1-1z"/><path d="M21 16v-2a4 4 0 0 0-4-4h-5"/><path d="M16 19a3 3 0 0 0 3-3V8a3 3 0 0 0-6 0v8a3 3 0 0 0 3 3z"/></svg>
+              </div>
+              <h3 class="mt-5 text-xl font-bold text-ink-900">Personal support</h3>
+              <p class="mt-3 text-base text-ink-600">
+                I answer in your messenger within 2 minutes. You talk to Alex — never a call center or a rotating rep.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section id="how" class="bg-sky-50 py-16 sm:py-24">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6">
+          <div class="mx-auto max-w-2xl text-center">
+            <p class="text-sm font-bold uppercase tracking-wider text-sky-700">How Propel works</p>
+            <h2 class="mt-3 text-3xl font-bold text-ink-900 sm:text-4xl">From today's utility bill to ownership in 5 years</h2>
+            <p class="mt-4 text-lg text-ink-600">
+              Prepaid TPO — you lock a lower solar rate upfront, avoid monthly escalators, and receive system ownership after year 5.
+            </p>
+          </div>
+
+          <ol class="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            <li class="relative">
+              <div class="relative grid h-16 w-16 place-items-center rounded-2xl bg-white text-2xl font-bold text-sky-700 shadow-card ring-1 ring-sky-200">1</div>
+              <h3 class="mt-5 text-lg font-bold text-ink-900">You qualify for Propel</h3>
+              <p class="mt-2 text-base text-ink-600">Share your address, electric bill, and roof details. We verify utility territory, roof condition, and soft-pull credit eligibility (min. FICO ~660).</p>
+            </li>
+            <li class="relative">
+              <div class="relative grid h-16 w-16 place-items-center rounded-2xl bg-white text-2xl font-bold text-sky-700 shadow-card ring-1 ring-sky-200">2</div>
+              <h3 class="mt-5 text-lg font-bold text-ink-900">You prepay at a discount</h3>
+              <p class="mt-2 text-base text-ink-600">Your prepaid amount is up to 30–40% below cash price. If you prefer not to pay all cash, partner financing (TriBeam / Concert Finance) can cover it — and the monthly payment is still below your utility bill.</p>
+            </li>
+            <li class="relative">
+              <div class="relative grid h-16 w-16 place-items-center rounded-2xl bg-white text-2xl font-bold text-sky-700 shadow-card ring-1 ring-sky-200">3</div>
+              <h3 class="mt-5 text-lg font-bold text-ink-900">Evolution Energy installs &amp; maintains</h3>
+              <p class="mt-2 text-base text-ink-600">During years 1–5, the system is owned by the tax-equity owner. They claim the commercial 48E credit and handle maintenance, monitoring, insurance, and roof damage — you keep power on and pay no escalators.</p>
+            </li>
+            <li class="relative">
+              <div class="relative grid h-16 w-16 place-items-center rounded-2xl bg-white text-2xl font-bold text-sky-700 shadow-card ring-1 ring-sky-200">4</div>
+              <h3 class="mt-5 text-lg font-bold text-ink-900">Year 5: ownership transfers to you</h3>
+              <p class="mt-2 text-base text-ink-600">After the 5-year compliance period, the system becomes yours automatically. No monthly solar lease payment, no utility rate hikes — just clean energy and long-term savings.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- COMPARISON TABLE -->
+      <section class="bg-white py-16 sm:py-24">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6">
+          <div class="mx-auto max-w-2xl text-center">
+            <p class="text-sm font-bold uppercase tracking-wider text-solar-700">Compare your options</p>
+            <h2 class="mt-3 text-3xl font-bold text-ink-900 sm:text-4xl">Propel Prepaid TPO vs. Cash vs. Traditional Loan</h2>
+            <p class="mt-4 text-lg text-ink-600">
+              How Prepaid TPO stacks up on upfront cost, ownership, tax credits, and monthly cash flow.
+            </p>
+          </div>
+
+          <div class="mt-10 overflow-x-auto rounded-3xl border border-gray-200 shadow-card">
+            <table class="min-w-full divide-y divide-gray-200 text-left text-sm">
+              <thead class="bg-gray-50">
+                <tr>
+                  <th scope="col" class="px-5 py-4 font-bold text-ink-900">Feature</th>
+                  <th scope="col" class="px-5 py-4 font-bold text-solar-800">Propel Prepaid TPO</th>
+                  <th scope="col" class="px-5 py-4 font-bold text-ink-900">Cash Purchase</th>
+                  <th scope="col" class="px-5 py-4 font-bold text-ink-900">Traditional Solar Loan</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gray-100 bg-white">
+                <tr>
+                  <td class="px-5 py-4 font-semibold text-ink-900">Upfront cost</td>
+                  <td class="px-5 py-4 bg-solar-50/70 font-medium text-ink-900">Up to 30–40% lower prepay; can be financed via partner loan</td>
+                  <td class="px-5 py-4 text-ink-700">Full system price upfront</td>
+                  <td class="px-5 py-4 text-ink-700">$0 down, full loan amount</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-4 font-semibold text-ink-900">Ownership years 1–5</td>
+                  <td class="px-5 py-4 bg-solar-50/70 text-ink-900">Third-party owner (Propel / tax-equity)</td>
+                  <td class="px-5 py-4 text-ink-700">You immediately</td>
+                  <td class="px-5 py-4 text-ink-700">You immediately</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-4 font-semibold text-ink-900">Ownership after year 5</td>
+                  <td class="px-5 py-4 bg-solar-50/70 font-bold text-ink-900">Transfers to you automatically</td>
+                  <td class="px-5 py-4 text-ink-700">You</td>
+                  <td class="px-5 py-4 text-ink-700">You</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-4 font-semibold text-ink-900">Federal tax credit</td>
+                  <td class="px-5 py-4 bg-solar-50/70 text-ink-900">Owner claims commercial 48E — no IRS paperwork for you</td>
+                  <td class="px-5 py-4 text-ink-700">Residential 25D ended Dec 31, 2025 — no credit</td>
+                  <td class="px-5 py-4 text-ink-700">Residential 25D ended Dec 31, 2025 — no credit</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-4 font-semibold text-ink-900">Monthly payment / bill</td>
+                  <td class="px-5 py-4 bg-solar-50/70 text-ink-900">Fixed lower rate; 0% escalator; loan payment below utility bill</td>
+                  <td class="px-5 py-4 text-ink-700">$0 after payoff (high upfront)</td>
+                  <td class="px-5 py-4 text-ink-700">Loan payment + residual utility; typically higher than Propel</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-4 font-semibold text-ink-900">Maintenance &amp; insurance</td>
+                  <td class="px-5 py-4 bg-solar-50/70 text-ink-900">Covered by owner during first 5 years</td>
+                  <td class="px-5 py-4 text-ink-700">Your responsibility / cost</td>
+                  <td class="px-5 py-4 text-ink-700">Your responsibility (unless added)</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-4 font-semibold text-ink-900">Credit check</td>
+                  <td class="px-5 py-4 bg-solar-50/70 text-ink-900">Soft pull, min. FICO ~660</td>
+                  <td class="px-5 py-4 text-ink-700">None / minimal</td>
+                  <td class="px-5 py-4 text-ink-700">Hard pull, credit dependent</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-4 font-semibold text-ink-900">Best for</td>
+                  <td class="px-5 py-4 bg-solar-50/70 font-medium text-ink-900">Lower bill + zero IRS hassle + easy transfer</td>
+                  <td class="px-5 py-4 text-ink-700">Cash-rich buyers</td>
+                  <td class="px-5 py-4 text-ink-700">Those who want ownership from day 1 and qualify</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="mt-4 text-xs text-ink-600">
+            * Illustrative comparison only. Actual terms, rates, and eligibility are determined by the Propel agreement, financing partner (TriBeam / Concert Finance), utility territory, and credit tier.
+          </p>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="bg-white py-16 sm:py-24">
+        <div class="mx-auto max-w-3xl px-4 sm:px-6">
+          <div class="text-center">
+            <p class="text-sm font-bold uppercase tracking-wider text-solar-700">Common concerns</p>
+            <h2 class="mt-3 text-3xl font-bold text-ink-900 sm:text-4xl">Straight answers, no fine print</h2>
+            <p class="mt-4 text-lg text-ink-600">
+              The questions every homeowner asks before signing. Here's exactly how Propel works.
+            </p>
+          </div>
+
+          <div class="mt-10 space-y-3">
+            <details class="group overflow-hidden rounded-2xl border border-gray-200 bg-white hover:border-sky-300">
+              <summary class="flex cursor-pointer list-none items-center gap-4 px-5 py-5">
+                <span class="grid h-10 w-10 flex-shrink-0 place-items-center rounded-xl bg-sky-100 text-sky-700">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+                </span>
+                <span class="flex-1 text-base font-semibold text-ink-900">What happens after 5 years? Does the system become mine?</span>
+                <svg class="chevron h-5 w-5 flex-shrink-0 text-ink-600" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <div class="faq-body text-base text-ink-700">
+                Yes. Under Propel's prepaid TPO structure, ownership transfers to you automatically after the 5-year compliance period. If you financed the prepayment with a partner loan, your loan payment continues until that loan is paid off — but the solar lease obligation is done, and your payment remains below what the utility would charge.
+              </div>
+            </details>
+
+            <details class="group overflow-hidden rounded-2xl border border-gray-200 bg-white hover:border-sky-300">
+              <summary class="flex cursor-pointer list-none items-center gap-4 px-5 py-5">
+                <span class="grid h-10 w-10 flex-shrink-0 place-items-center rounded-xl bg-sky-100 text-sky-700">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                </span>
+                <span class="flex-1 text-base font-semibold text-ink-900">How does the prepayment work? Can I finance it?</span>
+                <svg class="chevron h-5 w-5 flex-shrink-0 text-ink-600" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <div class="faq-body text-base text-ink-700">
+                You can prepay the discounted amount in cash, or finance it through Propel's partner lenders such as TriBeam / Concert Finance. Financing uses a soft credit pull (minimum FICO around 660), and the monthly loan payment is still structured to be lower than your current electric bill.
+              </div>
+            </details>
+
+            <details class="group overflow-hidden rounded-2xl border border-gray-200 bg-white hover:border-sky-300">
+              <summary class="flex cursor-pointer list-none items-center gap-4 px-5 py-5">
+                <span class="grid h-10 w-10 flex-shrink-0 place-items-center rounded-xl bg-sky-100 text-sky-700">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+                </span>
+                <span class="flex-1 text-base font-semibold text-ink-900">Do I need to claim any federal tax credit?</span>
+                <svg class="chevron h-5 w-5 flex-shrink-0 text-ink-600" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <div class="faq-body text-base text-ink-700">
+                No. Because the system is owned by a third party during the first 5 years, the owner claims the commercial 48E tax credit and handles depreciation and IRS compliance. You simply receive the reduced prepaid rate — no tax forms, no filings, no risk of unused credit.
+              </div>
+            </details>
+
+            <details class="group overflow-hidden rounded-2xl border border-gray-200 bg-white hover:border-sky-300">
+              <summary class="flex cursor-pointer list-none items-center gap-4 px-5 py-5">
+                <span class="grid h-10 w-10 flex-shrink-0 place-items-center rounded-xl bg-sky-100 text-sky-700">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                </span>
+                <span class="flex-1 text-base font-semibold text-ink-900">Do I pay for hail damage or roof repairs?</span>
+                <svg class="chevron h-5 w-5 flex-shrink-0 text-ink-600" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <div class="faq-body text-base text-ink-700">
+                No. During the ownership period, insurance, monitoring, maintenance, and damage repair are covered by the system owner. You never climb on the roof or pay out of pocket for hail damage to the panels.
+              </div>
+            </details>
+
+            <details class="group overflow-hidden rounded-2xl border border-gray-200 bg-white hover:border-sky-300">
+              <summary class="flex cursor-pointer list-none items-center gap-4 px-5 py-5">
+                <span class="grid h-10 w-10 flex-shrink-0 place-items-center rounded-xl bg-sky-100 text-sky-700">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                </span>
+                <span class="flex-1 text-base font-semibold text-ink-900">What if I sell my house in 5 years?</span>
+                <svg class="chevron h-5 w-5 flex-shrink-0 text-ink-600" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <div class="faq-body text-base text-ink-700">
+                The agreement is designed to transfer with the home. If you sell before year 5, the buyer assumes the remaining prepaid term and inherits the lower rate — a selling point, not a burden. If you sell after year 5, the system is already yours and conveys with the property.
+              </div>
+            </details>
+
+            <details class="group overflow-hidden rounded-2xl border border-gray-200 bg-white hover:border-sky-300">
+              <summary class="flex cursor-pointer list-none items-center gap-4 px-5 py-5">
+                <span class="grid h-10 w-10 flex-shrink-0 place-items-center rounded-xl bg-sky-100 text-sky-700">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+                </span>
+                <span class="flex-1 text-base font-semibold text-ink-900">If the company goes bankrupt, will I be stuck with panels?</span>
+                <svg class="chevron h-5 w-5 flex-shrink-0 text-ink-600" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <div class="faq-body text-base text-ink-700">
+                No. The panels are company / investor property during the term, so the owner must remove or transfer them. Either way, you stay connected to the grid and keep your power on — and after year 5 the system is already yours.
+              </div>
+            </details>
+
+            <details class="group overflow-hidden rounded-2xl border border-gray-200 bg-white hover:border-sky-300">
+              <summary class="flex cursor-pointer list-none items-center gap-4 px-5 py-5">
+                <span class="grid h-10 w-10 flex-shrink-0 place-items-center rounded-xl bg-sky-100 text-sky-700">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+                </span>
+                <span class="flex-1 text-base font-semibold text-ink-900">Is the discount only for the first year, then rates jump?</span>
+                <svg class="chevron h-5 w-5 flex-shrink-0 text-ink-600" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <div class="faq-body text-base text-ink-700">
+                No. Propel's prepaid TPO uses a fixed prepaid rate with a 0% escalator — there is no annual utility-style rate hike. By contrast, utility rates in California have historically climbed 4–6% per year, which is why the long-term savings gap widens over 25 years.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- CASE STUDY -->
+      <section class="bg-ink-900 py-16 text-white sm:py-24">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6">
+          <div class="grid items-center gap-10 lg:grid-cols-2">
+            <div class="relative">
+              <img
+                src="https://images.pexels.com/photos/32387194/pexels-photo-32387194.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                alt="A California home with rooftop solar panels installed under a Prepaid TPO program"
+                class="aspect-[4/3] w-full rounded-3xl border border-white/10 object-cover shadow-2xl"
+                width="600"
+                height="450"
+                loading="lazy"
+              />
+              <div class="absolute -right-3 -top-3 rounded-2xl bg-solar-400 px-4 py-2 font-bold text-ink-900 shadow-warm sm:-right-5">Illustrative case</div>
+            </div>
+
+            <div>
+              <svg class="h-10 w-10 text-solar-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+              <p class="mt-4 text-2xl font-semibold leading-snug sm:text-3xl">
+                California family: paid
+                <span class="text-solar-300">$280/mo</span> to utility →
+                <span class="text-solar-300">~$145/mo</span> financed prepay.
+              </p>
+              <p class="mt-4 text-lg text-gray-300">
+                Saving <span class="font-bold text-white">~$1,600 / year</span> in year 1 — with a 0% escalator, and the system transfers to them after year 5.
+              </p>
+
+              <div class="mt-8 grid grid-cols-3 gap-4">
+                <div class="rounded-2xl bg-white/5 p-4 text-center text-white ring-1 ring-white/10">
+                  <p class="text-xs font-semibold uppercase tracking-wide text-gray-300">Utility now</p>
+                  <p class="mt-1 text-2xl font-bold">$280</p>
+                  <p class="text-xs text-gray-300">/ month</p>
+                </div>
+                <div class="rounded-2xl bg-white/5 p-4 text-center text-white ring-1 ring-white/10">
+                  <p class="text-xs font-semibold uppercase tracking-wide text-gray-300">Propel estimate</p>
+                  <p class="mt-1 text-2xl font-bold">~$145</p>
+                  <p class="text-xs text-gray-300">/ month*</p>
+                </div>
+                <div class="rounded-2xl bg-solar-400 p-4 text-center text-ink-900">
+                  <p class="text-xs font-semibold uppercase tracking-wide text-ink-800">Year 1 savings</p>
+                  <p class="mt-1 text-2xl font-bold">~$1,600</p>
+                  <p class="text-xs text-ink-800">/ year</p>
+                </div>
+              </div>
+              <p class="mt-3 text-xs text-gray-400">
+                * Illustrative example only. Actual prepay amount, financing APR, and monthly payment depend on system size, utility territory, and credit tier.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CALCULATOR & FORM -->
+      <section id="calculator" class="bg-gradient-to-b from-white to-solar-50 py-16 sm:py-24">
+        <div class="mx-auto max-w-3xl px-4 sm:px-6">
+          <div class="text-center">
+            <p class="inline-flex items-center gap-2 rounded-full bg-solar-100 px-4 py-1.5 text-sm font-semibold text-solar-800">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .962 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.962 0z"/></svg>
+              Free estimate · 15-minute callback
+            </p>
+            <h2 class="mt-4 text-3xl font-bold text-ink-900 sm:text-4xl">How much can Propel save you?</h2>
+            <p class="mt-3 text-lg text-ink-600">
+              Slide to your average monthly utility bill — see estimated prepay, financed payment, and 25-year savings.
+            </p>
+          </div>
+
+          <div class="mt-10 overflow-hidden rounded-3xl border border-gray-200 bg-white shadow-card">
+            <div class="bg-gradient-to-r from-sky-600 to-sky-700 px-6 py-8 text-center text-white sm:px-10">
+              <p class="text-sm font-medium uppercase tracking-wide text-sky-50">Your monthly utility bill</p>
+              <p class="mt-1 text-4xl font-bold sm:text-5xl">$<span id="bill-value">280</span></p>
+
+              <div class="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-4">
+                <div class="text-left sm:text-center">
+                  <p class="text-xs text-sky-50">Est. system</p>
+                  <p class="text-xl font-bold"><span id="est-kw">7.5</span> kW</p>
+                </div>
+                <div class="text-right sm:text-center">
+                  <p class="text-xs text-sky-50">Est. prepay*</p>
+                  <p class="text-xl font-bold">$<span id="est-prepay">15,120</span></p>
+                </div>
+                <div class="text-left sm:text-center">
+                  <p class="text-xs text-sky-50">Est. loan / mo*</p>
+                  <p class="text-xl font-bold">$<span id="est-loan">140</span></p>
+                </div>
+                <div class="text-right sm:text-center">
+                  <p class="text-xs text-sky-50">25-yr savings*</p>
+                  <p class="text-xl font-bold text-solar-100">$<span id="est-25yr">90,000</span></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="px-6 py-8 sm:px-10">
+              <form id="lead-form" action="#" method="post" novalidate>
+                <label for="bill-slider" class="block text-sm font-semibold text-ink-800">
+                  Average monthly electric bill: $<span id="bill-label">280</span>
+                </label>
+                <input
+                  id="bill-slider"
+                  type="range"
+                  min="150"
+                  max="500"
+                  step="5"
+                  value="280"
+                  class="mt-3 w-full cursor-pointer"
+                  aria-describedby="bill-range-hint"
+                />
+                <div class="mt-1 flex justify-between text-xs text-ink-600">
+                  <span>$150</span>
+                  <span id="bill-range-hint">Drag to adjust</span>
+                  <span>$500</span>
+                </div>
+
+                <div class="mt-6 grid gap-4 sm:grid-cols-2">
+                  <div>
+                    <label for="zip" class="block text-sm font-semibold text-ink-800">
+                      ZIP code <span class="text-red-700" aria-hidden="true">*</span>
+                    </label>
+                    <input
+                      id="zip"
+                      name="zip"
+                      type="text"
+                      inputmode="numeric"
+                      required
+                      placeholder="e.g. 90241"
+                      class="mt-2 w-full rounded-xl border border-ink-500 bg-white px-4 py-3.5 text-base text-ink-900 placeholder:text-ink-600 focus:border-sky-700 focus:ring-2 focus:ring-sky-600"
+                      aria-required="true"
+                      aria-describedby="zip-error"
+                    />
+                    <p id="zip-error" role="alert" class="mt-2 hidden text-sm font-medium text-red-700"></p>
+                  </div>
+
+                  <div>
+                    <label for="phone" class="block text-sm font-semibold text-ink-800">
+                      Phone number <span class="text-red-700" aria-hidden="true">*</span>
+                    </label>
+                    <div class="relative mt-2">
+                      <svg class="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-ink-600" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                      <input
+                        id="phone"
+                        name="phone"
+                        type="tel"
+                        required
+                        placeholder="Your phone"
+                        class="w-full rounded-xl border border-ink-500 bg-white py-3.5 pl-12 pr-4 text-base text-ink-900 placeholder:text-ink-600 focus:border-sky-700 focus:ring-2 focus:ring-sky-600"
+                        aria-required="true"
+                        aria-invalid="false"
+                        aria-describedby="phone-error"
+                      />
+                    </div>
+                    <p id="phone-error" role="alert" class="mt-2 hidden text-sm font-medium text-red-700"></p>
+                  </div>
+                </div>
+
+                <div class="mt-4">
+                  <label for="credit-tier" class="block text-sm font-semibold text-ink-800">
+                    Estimated credit tier (soft pull, min. FICO ~660)
+                  </label>
+                  <select
+                    id="credit-tier"
+                    name="credit-tier"
+                    class="mt-2 w-full rounded-xl border border-ink-500 bg-white px-4 py-3.5 text-base text-ink-900 focus:border-sky-700 focus:ring-2 focus:ring-sky-600"
+                  >
+                    <option value="excellent">Excellent (720+)</option>
+                    <option value="good" selected>Good (680–719)</option>
+                    <option value="fair">Fair (660–679)</option>
+                    <option value="below">Below 660 / not sure</option>
+                  </select>
+                </div>
+
+                <button
+                  type="submit"
+                  class="mt-6 inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-solar-400 px-7 py-4 text-base font-bold text-ink-900 shadow-warm transition-all hover:bg-solar-300 hover:shadow-lg sm:w-auto"
+                >
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .962 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.962 0z"/></svg>
+                  Check my Propel savings
+                </button>
+
+                <div id="form-success" role="status" class="mt-6 hidden rounded-2xl border border-green-300 bg-green-50 p-5 text-center">
+                  <svg class="mx-auto h-12 w-12 text-green-700" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+                  <p class="mt-3 text-lg font-bold text-ink-900">Thank you!</p>
+                  <p class="mt-1 text-base text-ink-700">Alex will call you within 15 minutes with your exact Propel prepay and financing options.</p>
+                </div>
+
+                <p class="mt-4 flex items-start gap-2 text-sm text-ink-600">
+                  <svg class="mt-0.5 h-4 w-4 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+                  Preliminary estimate only. Actual savings depend on site inspection, utility territory, and financing terms. Data shared with OpenSolar and Alex.
+                </p>
+              </form>
+
+              <!-- ====== OPENSOLAR WIDGET (auto-inline, clean) ====== -->
+              <div id="opensolar-widget" class="mt-8 rounded-2xl border border-sky-200 bg-sky-50 p-6 text-center">
+                <h3 class="text-lg font-bold text-ink-900">Want an exact engineering design?</h3>
+                <p class="mt-1 text-sm text-ink-700">
+                  Fill out the quick form below — Alex will prepare a precise Propel proposal for your roof and utility usage.
+                </p>
+                <div class="mx-auto mt-4 max-w-xl">
+                  <script
+                    id="opensolar_lead_capture"
+                    type="text/javascript"
+                    src="https://api.opensolar.com/api/lead_capture_widget/345e23c20f9d484fbde4a98efd12187c"
+                  ></script>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-ink-900 text-gray-300">
+      <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+        <div class="grid gap-10 md:grid-cols-3">
+          <div class="md:col-span-2">
+            <div class="flex items-center gap-2 font-bold text-white">
+              <span class="grid h-9 w-9 place-items-center rounded-xl bg-solar-700 text-white">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+              </span>
+              <span class="text-lg">Alex · Solar Expert</span>
+            </div>
+            <p class="mt-4 max-w-xl text-sm leading-relaxed text-gray-300">
+              Alex is an independent sales manager. Installation and warranty by Evolution Energy. Propel Prepaid TPO terms are subject to contract with the system owner and financing partner (TriBeam / Concert Finance). This site is not the official company website.
+            </p>
+            <p class="mt-3 max-w-xl text-sm leading-relaxed text-gray-300">
+              Alex is an independent contractor. All contracts are with Evolution Energy. This site does not collect or store personal data except for the purpose of lead generation.
+            </p>
+            <p class="mt-3 max-w-xl text-xs leading-relaxed text-gray-400">
+              Savings estimates are illustrative and not guaranteed. Discounts up to 30–40% depend on state, utility, system size, and credit tier. Soft-pull credit check requires minimum FICO around 660. Ownership transfers after the 5-year compliance period.
+            </p>
+          </div>
+
+          <nav aria-label="Legal" class="md:justify-self-end">
+            <p class="text-sm font-semibold uppercase tracking-wide text-gray-400">Legal</p>
+            <ul class="mt-3 space-y-2 text-sm">
+              <li><a href="#" class="text-gray-200 underline-offset-2 hover:text-white hover:underline">Privacy Policy</a></li>
+              <li><a href="#" class="text-gray-200 underline-offset-2 hover:text-white hover:underline">Accessibility Statement</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="mt-10 border-t border-white/10 pt-6 text-sm text-gray-400">
+          <p>&copy; <span id="year">2026</span> Alex — Solar Expert. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        var slider = document.getElementById('bill-slider');
+        var billValue = document.getElementById('bill-value');
+        var billLabel = document.getElementById('bill-label');
+        var estKw = document.getElementById('est-kw');
+        var estPrepay = document.getElementById('est-prepay');
+        var estLoan = document.getElementById('est-loan');
+        var est25yr = document.getElementById('est-25yr');
+
+        function updateCalc() {
+          var bill = Number(slider.value);
+          var annualUtility = bill * 12;
+
+          var kw = annualUtility / 450;
+          var prepay = kw * 2000;
+          var loanMonthly = prepay * 0.00927;
+
+          var utility25 = annualUtility * ((Math.pow(1.045, 25) - 1) / 0.045);
+          var propel25 = loanMonthly * 12 * 15;
+          var savings25 = Math.max(0, utility25 - propel25);
+
+          billValue.textContent = bill;
+          billLabel.textContent = bill;
+          estKw.textContent = kw.toFixed(1);
+          estPrepay.textContent = Math.round(prepay).toLocaleString('en-US');
+          estLoan.textContent = Math.round(loanMonthly).toLocaleString('en-US');
+          est25yr.textContent = Math.round(savings25).toLocaleString('en-US');
+
+          slider.setAttribute('aria-valuetext', '$' + bill + ' per month');
+        }
+        slider.addEventListener('input', updateCalc);
+        updateCalc();
+
+        var form = document.getElementById('lead-form');
+        var phoneInput = document.getElementById('phone');
+        var phoneError = document.getElementById('phone-error');
+        var zipInput = document.getElementById('zip');
+        var zipError = document.getElementById('zip-error');
+        var success = document.getElementById('form-success');
+
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+
+          var digits = phoneInput.value.replace(/\D/g, '');
+          var zipDigits = zipInput.value.replace(/\D/g, '');
+          var valid = true;
+
+          if (digits.length < 10) {
+            phoneError.textContent = 'Please enter a valid phone number (at least 10 digits).';
+            phoneError.classList.remove('hidden');
+            phoneInput.setAttribute('aria-invalid', 'true');
+            valid = false;
+          } else {
+            phoneError.classList.add('hidden');
+            phoneInput.setAttribute('aria-invalid', 'false');
+          }
+
+          if (zipDigits.length !== 5) {
+            zipError.textContent = 'Please enter a 5-digit ZIP code.';
+            zipError.classList.remove('hidden');
+            zipInput.setAttribute('aria-invalid', 'true');
+            valid = false;
+          } else {
+            zipError.classList.add('hidden');
+            zipInput.setAttribute('aria-invalid', 'false');
+          }
+
+          if (!valid) {
+            if (digits.length < 10) phoneInput.focus();
+            else zipInput.focus();
+            return;
+          }
+
+          success.classList.remove('hidden');
+          form.querySelector('button[type="submit"]').blur();
+        });
+      })();
+    </script>
+  </body>
+</html>
